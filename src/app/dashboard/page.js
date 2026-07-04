@@ -1,10 +1,13 @@
-import react from "react";
-
-export default function Dashboard() {
+export default function StatsDashboard() {
   return (
-    <div className="p-10 text-center">
-      <h1 className="text-2xl font-bold text-green-600">Page Dashboard</h1>
-      <p>Bienvenue sur lespace tableau de bord !</p>
+    <div
+      style={{ padding: "50px", textAlign: "center", fontFamily: "sans-serif" }}
+    >
+      {" "}
+      <h1 style={{ color: "#3b82f6" }}>📊 Module Statistiques</h1>{" "}
+      <p>
+        Bienvenue sur linterface des graphiques et de lanalyse de données.
+      </p>{" "}
     </div>
   );
 }
